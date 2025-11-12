@@ -1,0 +1,22 @@
+Feature columns:
+  1. Age of policyholder
+  2. Annual income
+  3. Annual mileage driven
+  4. Body mass index
+  5. Credit score
+  6. Daily cigarette consumption
+  7. Exercise frequency
+  8. Home age
+  9. Home size
+  10. Mean salary in customer's postal code
+  11. Number of dependents
+  12. Past claim frequency in customer's postal code
+  13. Peak traffic levels in customer's city
+  14. Proximity to emergency services
+  15. Time at current job
+  16. Vehicle age
+  17. Vehicle engine size or horsepower
+  18. Weekly alcohol consumption
+  19. Years of driving/ownership experience
+  20. Years with current insurer
+  21. coverage_amount
